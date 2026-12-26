@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Essência da Confeitaria · Ponta Grossa</title>
+<meta name="description" content="Bolos, bombas de morango, rosquinhas e tortas da Essência da Confeitaria, em Ponta Grossa. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--v:#5a1230;--vd:#2c0a18;--ro:#ecbfc6;--mel:#d9993f;--cr:#fbf1e4;--ca:#8a4f1c;--tx:#2c0a18;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",sans-serif;background:var(--cr);color:var(--tx);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:800;line-height:1.02}
+a{color:inherit}
+.wrap{padding:clamp(64px,9vw,112px) var(--m)}
+.in{max-width:1180px;margin:0 auto}
+.kick{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;border-radius:4px;border:2px solid var(--mel);background:var(--mel);color:var(--vd);box-shadow:5px 5px 0 var(--vd)}
+.btn.o{background:transparent;color:var(--cr);border-color:var(--ro);box-shadow:none}
+/* topo */
+.top{background:var(--v);color:var(--cr);display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.top .ph{aspect-ratio:4/4.2;overflow:hidden;background:var(--vd)}
+.top .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.top .tx{padding:36px var(--m) 56px}
+.top .nome{font-family:Fraunces,serif;font-style:italic;font-weight:500;color:var(--ro);font-size:22px;margin-bottom:10px}
+.top h1{font-size:clamp(40px,11vw,60px);margin-bottom:18px}
+.top h1 em{font-style:italic;font-weight:600;color:var(--ro)}
+.top p.l{max-width:30em;margin-bottom:26px;font-size:18px}
+.bt{display:flex;flex-wrap:wrap;gap:14px}
+@media(min-width:900px){
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(100vh,820px)}
+ .top .tx{padding:96px var(--m) 72px;align-self:center;order:1;max-width:620px;justify-self:end}
+ .top .ph{order:2;aspect-ratio:auto;height:100%}
+ .top .ph img{object-position:50% 62%}
+}
+.fita{background:var(--mel);color:var(--vd);padding:22px var(--m);display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center;justify-content:center;font-weight:700;text-align:center}
+.fita b{font-family:Fraunces,serif;font-size:34px;line-height:1}
+/* vitrine */
+.vit h2{font-size:clamp(36px,8vw,64px);color:var(--v);margin-bottom:14px}
+.vit .kick{color:var(--ca)}
+.vit .sub{max-width:34em;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:2px solid var(--vd);box-shadow:6px 6px 0 var(--v);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:1/1.05}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .cb{padding:16px 16px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:22px;color:var(--v)}
+.card p{font-size:15px;flex:1}
+.pede{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--v);color:var(--cr);text-decoration:none;font-weight:700;font-size:15px;text-align:center;padding:0 10px;margin-top:6px}
+.card.last{grid-column:1/-1}
+.card.last .pic{aspect-ratio:16/10}
+@media(min-width:900px){.cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:28px}.card{grid-column:span 2}.card:nth-child(4){grid-column:2/span 2}.card.last{grid-column:span 2}.card.last .pic{aspect-ratio:1/1.05}.card h3{font-size:26px}.card p{font-size:16px}}
+/* casa */
+.casa{background:var(--vd);color:var(--cr)}
+.casa .g{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa h2{font-size:clamp(34px,7vw,58px);margin-bottom:18px}
+.casa .kick{color:var(--ro)}
+.casa .f1 img,.casa .f2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ro)}
+.casa .f2{display:none}
+.casa small{display:block;margin-top:8px;color:var(--ro);font-size:14px}
+@media(min-width:900px){.casa .g{grid-template-columns:1.2fr 1fr;align-items:center;gap:56px}.casa .f2{display:block;grid-column:1/-1}.casa .f2 img{aspect-ratio:21/9}}
+.frase{background:var(--ro);color:var(--vd);text-align:center}
+.frase p{font-family:Fraunces,serif;font-weight:800;font-size:clamp(30px,7vw,58px);line-height:1.08;max-width:18em;margin:0 auto}
+/* galeria */
+.gal h2{font-size:clamp(34px,7vw,56px);color:var(--v);margin-bottom:28px}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal figure img{width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--vd)}
+.gal figure:nth-child(1),.gal figure:nth-child(6){grid-column:1/-1}.gal figure:nth-child(1) img,.gal figure:nth-child(6) img{aspect-ratio:16/10}
+@media(min-width:900px){.gal .gr{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.gal figure:nth-child(1),.gal figure:nth-child(6){grid-column:auto}.gal figure:nth-child(n) img{aspect-ratio:1/1}}
+/* depoimentos */
+.dep{background:var(--v);color:var(--cr)}
+.dep h2{font-size:clamp(34px,7vw,56px);margin-bottom:30px}
+.dep .gd{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:var(--cr);color:var(--vd);padding:24px;border:2px solid var(--vd);box-shadow:6px 6px 0 var(--mel)}
+.dep blockquote p{font-size:16px;margin-bottom:14px}
+.dep cite{font-style:normal;font-weight:700;font-size:15px;color:var(--v)}
+.dep .st{color:var(--ca);letter-spacing:.2em;margin-bottom:8px;font-size:18px}
+@media(min-width:900px){.dep .gd{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--mel);color:var(--vd)}
+.ped h2{font-size:clamp(34px,7vw,56px);margin-bottom:24px}
+.ped form{background:var(--cr);border:2px solid var(--vd);box-shadow:8px 8px 0 var(--vd);padding:24px;max-width:720px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+.ped legend{font-weight:700;margin-bottom:10px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid var(--vd);background:#fff}
+.ped label:has(input[type=checkbox]:checked){background:var(--v);color:var(--cr)}
+.ped label:has(:focus-visible){outline:3px solid var(--vd);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--vd);padding:0 14px;margin:8px 0 16px;background:#fff;font-family:inherit}
+.ped [data-msg]{background:#f1e4d0;padding:14px;margin-bottom:16px;font-size:15px}
+.ped .btn{width:100%;background:var(--v);color:var(--cr);border-color:var(--v);box-shadow:none}
+/* duvidas */
+.duv h2{font-size:clamp(34px,7vw,56px);color:var(--v);margin-bottom:24px}
+.duv details{border-bottom:2px solid var(--vd);max-width:760px}
+.duv summary{font-family:Fraunces,serif;font-weight:800;font-size:20px;padding:12px 0}
+.duv details p{padding:0 0 18px}
+/* horario */
+.hor{background:var(--vd);color:var(--cr);padding-bottom:calc(clamp(64px,9vw,112px) + 84px)}
+.hor .kick{color:var(--ro)}
+.hor h2{font-size:clamp(34px,7vw,56px);margin-bottom:24px}
+.hor .gg{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0;max-width:420px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #6b3a4a}
+.hor address{font-style:normal;margin-bottom:20px;font-size:19px}
+@media(min-width:900px){.hor .gg{grid-template-columns:1fr 1fr}.hor{padding-bottom:clamp(64px,9vw,112px)}}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;min-height:54px;transform:translateY(170%);transition:transform 300ms cubic-bezier(.23,1,.32,1);background:var(--mel);color:var(--vd);font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none;border:2px solid var(--vd);box-shadow:4px 4px 0 var(--vd)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="top">
+ <div class="tx">
+  <p class="nome" data-abre="0">Essência da Confeitaria</p>
+  <h1 data-abre="1">Doce de confeitaria, <em>feito para a sua mesa.</em></h1>
+  <p class="l" data-abre="2">Bolos, bombas de morango, rosquinhas e as tortas da vitrine, em Ponta Grossa. Escolha e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+ <div class="ph"><img src="img/hero.jpg" alt="Bolo de creme com laço de fita marrom sobre a mesa de carvalho" fetchpriority="high"></div>
+</header>
+<div class="fita"><span><b>4,6</b> nota no Google</span><span><b>1.183</b> avaliações</span><span>Uvaranas, Ponta Grossa</span></div>
+<section class="wrap vit" id="vitrine"><div class="in">
+ <p class="kick">A vitrine</p><h2>O que sai da casa</h2>
+ <p class="sub">Toque em pedir e a mensagem já vai pronta. Preços e o que tem hoje, a casa responde no WhatsApp.</p>
+ <div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolos de festa" loading="lazy"></div><div class="cb"><h3>Bolos de festa</h3><p>Bolo de creme com raspas de chocolate, fechado com laço de fita marrom.</p><a data-btn class="pede" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%20os%20bolos%20como%20o%20do%20la%C3%A7o%20de%20fita.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bombas.jpg" alt="Bombas de morango" loading="lazy"></div><div class="cb"><h3>Bombas de morango</h3><p>Massa com açúcar, chantilly e morango fresco por cima.</p><a data-btn class="pede" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20pedir%20as%20bombas%20de%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/rosquinha.jpg" alt="Rosquinhas" loading="lazy"></div><div class="cb"><h3>Rosquinhas</h3><p>Rosquinha com açúcar por cima.</p><a data-btn class="pede" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20pedir%20as%20rosquinhas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/fatia.jpg" alt="Bolo na fatia" loading="lazy"></div><div class="cb"><h3>Bolo na fatia</h3><p>Fatia de bolo de camadas de chocolate, servida na mesa do café.</p><a data-btn class="pede" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20uma%20fatia%20de%20bolo%20de%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card last" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de tortas" loading="lazy"></div><div class="cb"><h3>Vitrine de tortas</h3><p>Tortas e bolos fatiados com frutas vermelhas, na vitrine da casa.</p><a data-btn class="pede" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20tortas%20da%20vitrine.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div>
+</div></section>
+<section class="wrap casa"><div class="in g">
+ <div class="f1" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Essência da Confeitaria com o letreiro e a bandeira da casa" loading="lazy"></div></div>
+ <div><p class="kick">A casa</p><h2>Rua Almirante Barroso, 1770</h2><p>Confeitaria e café no bairro Uvaranas, em Ponta Grossa. Entre, escolha na vitrine e sente à mesa.</p><small>Funcionamos de segunda a sábado, das 9h às 20h.</small></div>
+ <div class="f2" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa do café com fatias de bolo" loading="lazy"></div></div>
+</div></section>
+<section class="wrap frase"><p data-palavras>Bolo com laço de fita, chantilly com morango e café à mesa.</p></section>
+<section class="wrap gal"><div class="in"><h2>Direto da vitrine</h2><div class="gr"><figure><img src="img/laco.jpg" alt="Doces da Essência da Confeitaria" loading="lazy"></figure><figure><img src="img/bombas2.jpg" alt="Doces da Essência da Confeitaria" loading="lazy"></figure><figure><img src="img/rosquinha2.jpg" alt="Doces da Essência da Confeitaria" loading="lazy"></figure><figure><img src="img/vitrine2.jpg" alt="Doces da Essência da Confeitaria" loading="lazy"></figure><figure><img src="img/rosquinhaF.jpg" alt="Doces da Essência da Confeitaria" loading="lazy"></figure><figure><img src="img/bombasF.jpg" alt="Doces da Essência da Confeitaria" loading="lazy"></figure></div></div></section>
+<section class="wrap dep"><div class="in"><h2>Quem deu 5 estrelas</h2><div class="gd">
+<blockquote data-entra="sobe"><div class="st" aria-hidden="true">★★★★★</div><p>Eu amei o local a experiência gastronômica foi muito boa o empadão de frango é sensacional e aquele bolo de amarula é divino.</p><cite>Albert D. no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="st" aria-hidden="true">★★★★★</div><p>Atendimento maravilhoso desde sempre,, tudo muito gostoso , a coxinha é uma das melhores , os bolos então especial.</p><cite>Silvana K. no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="st" aria-hidden="true">★★★★★</div><p>Uma padaria maravilhosa, daquelas que vale a pena atravessar a cidade para visitar! Todos os salgados, doces e cafés são simplesmente deliciosos, tudo feito com muito capricho e qualidade.</p><cite>Ana Cláudia B. no Google</cite></blockquote>
+</div></div></section>
+<section class="wrap ped" id="pedido"><div class="in"><h2>Monte o seu pedido</h2>
+<form data-pedido="5542984244337" data-oi="Oi, Essência! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo de festa" checked>bolo de festa</label><label><input type="checkbox" value="bombas de morango">bombas de morango</label><label><input type="checkbox" value="rosquinhas">rosquinhas</label><label><input type="checkbox" value="fatia de bolo">fatia de bolo</label><label><input type="checkbox" value="torta da vitrine">torta da vitrine</label></fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Essência! Vim pelo site e quero fazer um pedido.</p>
+ <a data-btn data-envia class="btn" href="https://wa.me/5542984244337" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+<section class="wrap duv"><div class="in"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha na vitrine ou no monte o pedido e toque em enviar: a mensagem já vai pronta para o WhatsApp da casa.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a casa passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Faz bolo sob encomenda?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 9h às 20h. Domingo fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá. A casa fica na Rua Almirante Barroso, 1770, no bairro Uvaranas, em Ponta Grossa.</p></details>
+</div></section>
+<footer class="wrap hor"><div class="in gg"><div><p class="kick">Horário e endereço</p><h2>Venha tomar um café</h2><address>R. Alm. Barroso, 1770<br>Uvaranas, Ponta Grossa - PR<br>CEP 84020-030</address><a data-btn class="btn" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda a sexta</span><b>09h às 20h</b></li><li><span>Sábado</span><b>09h às 20h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div></footer>
+<a class="fixo" id="fixo" href="https://wa.me/5542984244337?text=Oi%2C%20Ess%C3%AAncia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener("scroll",()=>document.getElementById("fixo").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
